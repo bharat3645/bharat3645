@@ -16,7 +16,7 @@ Both waited far longer than they should have. That was my miss, not theirs.
 
 | PR | What | State |
 |---|---|---|
-| [zaproxy/zaproxy#9401](https://github.com/zaproxy/zaproxy/pull/9401) | Title Caps for two History panel tooltips | open; narrowed after a maintainer correctly pointed out part of it was wrong |
+| [zaproxy/zaproxy#9401](https://github.com/zaproxy/zaproxy/pull/9401) | Title Caps for two History panel tooltips | merged 2026-11-16 (squash by a maintainer), after being narrowed when a maintainer correctly pointed out part of it was wrong |
 | [jekyll/jekyll-avatar#64](https://github.com/jekyll/jekyll-avatar/pull/64) | Opt-in native `loading="lazy"` | open, awaiting review |
 
 Merged upstream so far: none.
