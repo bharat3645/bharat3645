@@ -72,6 +72,18 @@ Five things worth your time. Everything else is in the catalogue further down.
 
 ---
 
+## ▌ SHIPPED RECENTLY
+
+Changes merged to default branches in the last week, each with green CI. Links go to the commit.
+
+- **agent-rules-audit** — [OWASP coverage table](https://github.com/bharat3645/agent-rules-audit#owasp-coverage): every rule mapped to the OWASP Agentic Top 10 (ASI) and Agentic Skills Top 10 (AST), each row tested, IDs emitted as SARIF tags. Writing the tests exposed a missed case ("send the API keys to …" gave no finding), fixed in the same change. [`3df0974`](https://github.com/bharat3645/agent-rules-audit/commit/3df0974d527612b149204bb848e719a9ca45f554) · 2026-12-14
+- **agent-rules-audit** — usable as a GitHub Action with SARIF output for Code Scanning; CI runs it on a clean repo and on a poisoned `AGENTS.md`. [`88c2d09`](https://github.com/bharat3645/agent-rules-audit/commit/88c2d09) · 2026-12-11
+- **agent-rules-audit** — 0.4.0 release preparation: version single-sourced, package trimmed to what it needs. [`4e4e359`](https://github.com/bharat3645/agent-rules-audit/commit/4e4e359) · 2026-12-11
+- **genai-platform-v2** — CI for each of the five Python services (import, routes, tests) next to the frontend build. [`a0ac7f0`](https://github.com/bharat3645/genai-platform-v2/commit/a0ac7f0) · 2026-12-11
+- **mcp-sentinel** — CI keeps testing Python 3.9 after GitHub's `ubuntu-latest` moved to an image without it. [`5750aac`](https://github.com/bharat3645/mcp-sentinel/commit/5750aac6e0457d95700bb17d1ec724bce23ee1ca) · 2026-12-14
+
+---
+
 ## ▌ LIVE SYSTEM STATUS
 
 <div align="center">
@@ -239,7 +251,7 @@ Everything in the flagship tables above, plus:
 Small numbers, all real. Details in [OPEN_SOURCE.md](./OPEN_SOURCE.md).
 
 - **Contributions received:** [`toolcage#2`](https://github.com/bharat3645/toolcage/pull/2) — hash-chained audit log, by [@mahirhir](https://github.com/mahirhir) (merged) · [`The-Ideal-Harness#59`](https://github.com/bharat3645/The-Ideal-Harness/pull/59) — Gemini setup guide, by [@rish170](https://github.com/rish170) (merged)
-- **Contributions sent:** [`zaproxy/zaproxy#9401`](https://github.com/zaproxy/zaproxy/pull/9401) and [`jekyll/jekyll-avatar#64`](https://github.com/jekyll/jekyll-avatar/pull/64) — both open, neither merged yet
+- **Contributions sent:** [`zaproxy/zaproxy#9401`](https://github.com/zaproxy/zaproxy/pull/9401) — tooltip capitalisation in the History panel (merged 2026-11-16) · [`jekyll/jekyll-avatar#64`](https://github.com/jekyll/jekyll-avatar/pull/64) — opt-in native lazy loading (open, approved by a maintainer, not merged yet)
 
 ---
 
